@@ -6,6 +6,7 @@ SneaX, a Robinhood clone, is a free-trading that allows shoe connoisseurs to pur
 List of features needed for the minimum viable product, MVP
 
 # [User Stories](https://github.com/Simonvargas/SneaX/wiki/User-Stories)
+User's guide to our website
 
 # [Database Schema](https://github.com/Simonvargas/SneaX/wiki/Database-Schema)
 Schema of the PostgresQL database
