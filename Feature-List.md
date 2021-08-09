@@ -1,4 +1,3 @@
-
 # Features:
 ## 1. New account creation, log in, log out, and guest/demo login
 - Users can sign up, log in, and log out.
@@ -17,9 +16,9 @@
 
 ## 4. Asset Stock Search
 - Logged in users can browse through categories of brands to search for a shoe
-- Logged in users can search for a shoe by either name or brand through the searchbar
+- Logged in users can search for a shoe by either name or brand through the search-bar
 
-## 4. Watchlist
+## 5. Watchlist
 - Logged in users can choose to add a specific stock to their watchlist
 - Logged in users can remove a specified stock from their watchlist
 
