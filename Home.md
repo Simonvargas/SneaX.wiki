@@ -1,1 +1,12 @@
-Welcome to the SneaX wiki!
+Welcome to SneaX
+
+EventFitnessLife, a Robinhood clone, is a free-trading that allows shoe connoisseurs to purchase stock on the most luxurious and exclusive sneakers in the market .  This site enables users to add users to browser through a variety of categories of luxury brands and purchase stocks for the shoe of their liking.
+
+# [Feature List](https://github.com/Simonvargas/SneaX/wiki/Feature-List)
+List of features needed for the minimum viable product, MVP
+
+# [DataBase Schema](https://github.com/Simonvargas/househop/wiki/Database-Schema)
+Schema of the PostgresQL database
+
+# [Frontend Routes](https://github.com/Simonvargas/matterovermind/wiki/FrontEnd-Routes)
+List of routes
