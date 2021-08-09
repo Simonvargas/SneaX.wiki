@@ -10,4 +10,9 @@ List of features needed for the minimum viable product, MVP
 # [Database Schema](https://github.com/Simonvargas/SneaX/wiki/Database-Schema)
 Schema of the PostgresQL database
 
+# [Frontend Routes](https://github.com/Simonvargas/SneaX/wiki/FrontEnd-Routes)
+List of routes
+
+# [API Routes](https://github.com/Simonvargas/feelbrite/wiki/API-routes)
+List of API routes
 
