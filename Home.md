@@ -8,6 +8,6 @@ List of features needed for the minimum viable product, MVP
 # [User Stories](https://github.com/Simonvargas/SneaX/wiki/User-Stories)
 
 # [Database Schema](https://github.com/Simonvargas/SneaX/wiki/Database-Schema)
-Database scheme for Sneax
+Schema of the PostgresQL database
 
 
