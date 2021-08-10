@@ -15,5 +15,5 @@ Schema of the PostgresQL database
 List of routes
 
 # [API Routes](https://github.com/Simonvargas/feelbrite/wiki/API-routes)
-routes that return HTML page that user interacts with
+routes that return HTML page that user can interact with
 
