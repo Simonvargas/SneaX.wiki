@@ -18,6 +18,6 @@ This page displays a signup form.
 If logged in, this page display the home page which is the user's dashboard/portfolio and their watchlist. If not logged in, it display information of website.
 - GET /
 
-# `/item/:id
+# `/item/:id`
 This page display details about a specific item that was clicked on by the user.
 - GET /
