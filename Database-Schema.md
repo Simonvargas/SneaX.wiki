@@ -12,7 +12,7 @@
 
 * User hasMany stock items
 
-# Items
+# `Items`
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -24,7 +24,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-# Portfolio
+# `Portfolio`
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -37,7 +37,7 @@
 
 Porfolio belongs to User
 
-# Watchlist 
+# `Watchlist` 
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -48,7 +48,7 @@ Porfolio belongs to User
 
 * Watchlist belongsTo User
 
-# Brands/Categories
+# `Brands/Categories`
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
