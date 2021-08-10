@@ -56,3 +56,5 @@ Token belongs to User
 
 * Watchlist belongsTo User
 * Watchlist hasMany SneaX
+
+<img width="548" alt="Screen Shot 2021-08-10 at 7 02 18 PM" src="https://user-images.githubusercontent.com/42120659/128945729-5c2a5730-6218-411c-95af-accb450b5aae.png">
