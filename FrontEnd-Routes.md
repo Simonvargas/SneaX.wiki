@@ -15,7 +15,7 @@ This page displays a signup form.
 - POST /signup
 
 # `/`
-If logged in, this page display the home page which is the user's dashboard/portfolio. If not logged in, it display information of website.
+If logged in, this page display the home page which is the user's dashboard/portfolio and their watchlist. If not logged in, it display information of website.
 - GET /
 
 # `/item/:id
