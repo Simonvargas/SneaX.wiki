@@ -7,48 +7,53 @@
 | last_name | string | not null, unique |
 | user_name | string | not null, unique |
 | hashed_password |  string  | not null |
-| createdAt |  date  | not null |
-| updatedAt |  date  | not null |
+| created_at |  date  | not null |
+| updated_at |  date  | not null |
 
 * User hasMany stock items
 
-# Stockitems
+# Items
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(255) | not null|
-| price | int | not null |
-| image | varchar | not null |
-| image | string |  not null |
-| date | datetime | not null |
-| address| string(255) | not null |
-| city| string(255) | not null |
-| state | string(255) | not null |
-| capacity | int | not null |
-| createdAt | date | not null |
-| updatedAt | date | not null |
+| name | string | not null|
+| token_price | int | not null |
+| image | string | not null |
+| details | string | not null |
+| brand_id | Integer |  not null |
+| created_at | date | not null |
+| updated_at | date | not null |
 
-* Events belongsTo User
-* Events hasMany Registration
-* Events belongsTo Categories
+# Portfolio
+| column name | data type | details|
+| ---- | ------ | ------------ |
+| id | integer | not null, PK |
+| user_id | string | not null, unique |
+| token_id | string | not null, unique |
+| number_of_tokens | Integer | not null, unique |
+| current_value | string | not null, unique |
+| created_at |  date  | not null |
+| updated_at |  date  | not null |
+
+Porfolio belongs to User
 
 # Watchlist 
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| userId | integer | not null |
-| stockItemId | integer | not null |
-| createdAt | date | not null |
-| updatedAt | date | not null |
+| user_id | integer | not null |
+| stock_item_id | integer | not null |
+| created_at | date | not null |
+| updated_at | date | not null |
 
 * Watchlist belongsTo User
 
-# Categories
+# Brands/Categories
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| type/brand | varchar | not null |
-| createdAt | date | not null |
-| updatedAt | date | not null |
+| type/brand | string | not null |
+| created_at | date | not null |
+| updated_at | date | not null |
 
 * Categories hasMany stock items
