@@ -36,7 +36,7 @@
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
 | user_id | integer | not null |
-| sneax_id | string | not null |
+| sneax_id | integer | not null |
 | price_per_share | Integer | not null |
 | number_of_shares | Integer | not null |
 | created_at |  date  | not null |
