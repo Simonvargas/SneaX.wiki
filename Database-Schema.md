@@ -12,12 +12,21 @@
 
 * User hasMany stock items
 
+# `Cash`
+| column name | datatype | details |
+| ---- | ------ | ------------ |
+| id | integer | not null, PK |
+| user_id | string | not null |
+| cash | string | not null |
+| created_at | date | not null |
+| updated_at | date | not null |
+
 # `Items`
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
 | name | string | not null|
-| token_price | int | not null |
+| market_price | int | not null |
 | image | string | not null |
 | details | string | not null |
 | brand_id | Integer |  not null |
@@ -31,7 +40,6 @@
 | user_id | string | not null, unique |
 | token_id | string | not null, unique |
 | number_of_tokens | Integer | not null, unique |
-| current_value | string | not null, unique |
 | created_at |  date  | not null |
 | updated_at |  date  | not null |
 
@@ -41,6 +49,7 @@ Porfolio belongs to User
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
+| list_name| string | not null |
 | user_id | integer | not null |
 | stock_item_id | integer | not null |
 | created_at | date | not null |
