@@ -1,4 +1,4 @@
-### Welcome to **SneaX** 
+# Welcome to **SneaX** 
 
 A full-stack application inspired by Robinhood
 
