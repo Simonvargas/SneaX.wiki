@@ -2,9 +2,11 @@
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| userName | string(50) | not null, unique |
-| email | string(255) | not null, unique |
-| hashedPassword |    | not null |
+| email | string | not null, unique |
+| first_name | string | not null, unique |
+| last_name | string | not null, unique |
+| user_name | string | not null, unique |
+| hashed_password |  string  | not null |
 | createdAt |  date  | not null |
 | updatedAt |  date  | not null |
 
