@@ -7,21 +7,16 @@
 | last_name | string | not null, unique |
 | user_name | string | not null, unique |
 | hashed_password |  string  | not null |
+| date_of_birth | date | not null|
+| wallet | integer |             |
 | created_at |  date  | not null |
 | updated_at |  date  | not null |
 
-* User hasMany stock items
+* User hasMany SneaX
+* User hasMany watchlist
+* User hasMany Tokens
 
-# `Cash`
-| column name | datatype | details |
-| ---- | ------ | ------------ |
-| id | integer | not null, PK |
-| user_id | string | not null |
-| cash | string | not null |
-| created_at | date | not null |
-| updated_at | date | not null |
-
-# `Items`
+# `SneaX`
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -29,21 +24,25 @@
 | market_price | int | not null |
 | image | string | not null |
 | details | string | not null |
-| brand_id | Integer |  not null |
+| brand_name| string | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
 
-# `Portfolio`
+* SneaX belongsTo User
+* SneaX belongsTo Watchlist
+
+# `Shares`
 | column name | data type | details|
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| user_id | string | not null, unique |
-| token_id | string | not null, unique |
-| number_of_tokens | Integer | not null, unique |
+| user_id | string | not null |
+| sneax_id | string | not null |
+| number_of_shares | Integer | not null |
+| price_per_share | Integer | not null |
 | created_at |  date  | not null |
 | updated_at |  date  | not null |
 
-Porfolio belongs to User
+Token belongs to User
 
 # `Watchlist` 
 | column name | datatype | details |
@@ -51,18 +50,9 @@ Porfolio belongs to User
 | id | integer | not null, PK |
 | list_name| string | not null |
 | user_id | integer | not null |
-| stock_item_id | integer | not null |
+| sneax_id | integer | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
 
 * Watchlist belongsTo User
-
-# `Brands/Categories`
-| column name | datatype | details |
-| ---- | ------ | ------------ |
-| id | integer | not null, PK |
-| type/brand | string | not null |
-| created_at | date | not null |
-| updated_at | date | not null |
-
-* Categories hasMany stock items
+* Watchlist hasMany SneaX
