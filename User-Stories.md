@@ -61,7 +61,7 @@
      * I can click "Edit" to make permanent changes to my watchlist name.
       * I can delete my watchlist.
 
-## item/:id
+## sneax/:id
 
 ### Buying shares of SneaX
 
