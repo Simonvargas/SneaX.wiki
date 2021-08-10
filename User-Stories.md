@@ -51,22 +51,32 @@
   * When I'm on the `/dashboard` page:
     * I can view my purchased Sneax and my watchlist. 
       * A user is able to click on each and take you to the item's page.
-      
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
 
-### Updating watchlist
+### Watchlist
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to post, edit or delete my watchlist.
+  * When I'm on the `/dashboard` page:
+   * I can view items on my watchlist.
+    * I can post a new watchlist.
+     * I can click "Edit" to make permanent changes to my watchlist name.
+      * I can delete my watchlist.
 
-### Deleting items
+## item/:id
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+### Buying shares of SneaX
+
+* As a logged in user, I want to be able to specified the number of shares I want to purchase and view the price.
+
+### Selling shares of SneaX
+
+* As a logged in user, I want to be able to sell my shares of SneaX by clicking the sell button.
+  * When I'm on the `/item/:id` page:
+    * I can click "Sell" to permanently sell the shares I have bought.
+
+### Adding to watchlist
+
+* As a logged in user, I want to be able to add SneaX to my watchlist by clicking on the add to list button.
+
+### deleting from watchlist
+
+* As a logged in user, I want to be able to remove a SneaX from my watchlist by clicking on the remove from watchlist button.
