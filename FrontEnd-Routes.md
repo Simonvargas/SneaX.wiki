@@ -15,11 +15,8 @@ This page displays a signup form.
 - POST /signup
 
 # `/`
-This page display the home page which is the user's dashboard/portfolio.
+If logged in, this page display the home page which is the user's dashboard/portfolio. If not logged in, it display information of website.
 - GET
 
-# `/profile`
-This page display the user profile. it contains their details about the user and their registration details for their events.
-
 # `/item/:id
-This page display details about a specific event that was clicked on by the user.
+This page display details about a specific item that was clicked on by the user.
