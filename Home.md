@@ -5,15 +5,15 @@ A full-stack application inspired by Robinhood
 ## [Feature List](https://github.com/Simonvargas/SneaX/wiki/Feature-List)
 List of minimum viable product features, MVP
 
-# [User Stories](https://github.com/Simonvargas/SneaX/wiki/User-Stories)
+## [User Stories](https://github.com/Simonvargas/SneaX/wiki/User-Stories)
 User's guide to our website
 
-# [Database Schema](https://github.com/Simonvargas/SneaX/wiki/Database-Schema)
+## [Database Schema](https://github.com/Simonvargas/SneaX/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-# [Frontend Routes](https://github.com/Simonvargas/SneaX/wiki/FrontEnd-Routes)
+## [Frontend Routes](https://github.com/Simonvargas/SneaX/wiki/FrontEnd-Routes)
 API routes used for AJAX requests that return JSON objects from the database 
 
-# [API Routes](https://github.com/Simonvargas/feelbrite/wiki/API-routes)
+## [API Routes](https://github.com/Simonvargas/feelbrite/wiki/API-routes)
 routes that return HTML page that user can interact with
 
