@@ -1,4 +1,4 @@
-Welcome to #SneaX#
+Welcome to #SneaX
 
 SneaX, a Robinhood clone, is a free-trading that allows shoe connoisseurs to purchase stock on the most luxurious and exclusive sneakers in the market.  This site enables users to add users to browser through a variety of categories of luxury brands and purchase stocks for the shoe of their liking.
 
