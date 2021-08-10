@@ -3,7 +3,7 @@
 A full-stack application inspired by Robinhood
 
 # [Feature List](https://github.com/Simonvargas/SneaX/wiki/Feature-List)
-List of features needed for the minimum viable product, MVP
+List of minimum viable product features, MVP
 
 # [User Stories](https://github.com/Simonvargas/SneaX/wiki/User-Stories)
 User's guide to our website
@@ -15,5 +15,5 @@ Schema of the PostgresQL database
 List of routes
 
 # [API Routes](https://github.com/Simonvargas/feelbrite/wiki/API-routes)
-List of API routes
+routes that return HTML page that user interacts with
 
