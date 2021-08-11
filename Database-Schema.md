@@ -41,7 +41,7 @@
 | created_at |  date  | not null |
 | updated_at |  date  | not null |
 
-Shares belongs to User
+* Shares belongs to User
 
 # `Watchlist` 
 | column name | datatype | details |
@@ -59,7 +59,7 @@ Shares belongs to User
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| list_id| string | not null |
+| list_id| integer | not null |
 | sneax_id | integer | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
