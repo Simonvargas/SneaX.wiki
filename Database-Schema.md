@@ -66,4 +66,4 @@
 
 * Watch belongsTo Watchlist
 
-<img width="548" alt="Screen Shot 2021-08-10 at 7 02 18 PM" src="https://user-images.githubusercontent.com/42120659/128945729-5c2a5730-6218-411c-95af-accb450b5aae.png">
+<img width="760" alt="Screen Shot 2021-08-11 at 5 40 36 PM" src="https://user-images.githubusercontent.com/42120659/129107220-f5a8148d-5d63-4171-b7a3-66ec63a589e6.png">
