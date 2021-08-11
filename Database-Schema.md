@@ -1,5 +1,3 @@
-<img width="760" alt="Screen Shot 2021-08-11 at 5 40 36 PM" src="https://user-images.githubusercontent.com/42120659/129107220-f5a8148d-5d63-4171-b7a3-66ec63a589e6.png">
-
 # `Users`
 | column name | data type | details|
 | ---- | ------ | ------------ |
@@ -67,3 +65,5 @@
 | updated_at | date | not null |
 
 * Watch belongsTo Watchlist
+
+<img width="760" alt="Screen Shot 2021-08-11 at 5 40 36 PM" src="https://user-images.githubusercontent.com/42120659/129107220-f5a8148d-5d63-4171-b7a3-66ec63a589e6.png">
