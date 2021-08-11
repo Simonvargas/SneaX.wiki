@@ -17,6 +17,7 @@ This page displays a signup form.
 # `/`
 If logged in, this page display the home page which is the user's dashboard/portfolio and their watchlist. If not logged in, it display information of website.
 - GET /
+- GET /sneax/:id
 - POST /watchlist
 - PUT /watchlist/:id
 - DELETE /watchlist/:id
@@ -24,5 +25,5 @@ If logged in, this page display the home page which is the user's dashboard/port
 # `/sneax/:id`
 This page display details about a specific item that was clicked on by the user.
 - GET /sneax/:id
-- POST /sneax/:id
-- DELETE /sneax/:id
+- POST /watch/:id
+- DELETE /watch/:id
