@@ -29,7 +29,6 @@
 | updated_at | date | not null |
 
 * SneaX belongsTo User
-* SneaX belongsTo Watchlist
 
 # `Shares`
 | column name | data type | details|
@@ -42,7 +41,7 @@
 | created_at |  date  | not null |
 | updated_at |  date  | not null |
 
-Token belongs to User
+Shares belongs to User
 
 # `Watchlist` 
 | column name | datatype | details |
@@ -50,11 +49,21 @@ Token belongs to User
 | id | integer | not null, PK |
 | list_name| string | not null |
 | user_id | integer | not null |
-| sneax_id | integer | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
 
 * Watchlist belongsTo User
-* Watchlist hasMany SneaX
+* Watchlist hasMany watch
+
+# `Watch` 
+| column name | datatype | details |
+| ---- | ------ | ------------ |
+| id | integer | not null, PK |
+| list_id| string | not null |
+| sneax_id | integer | not null |
+| created_at | date | not null |
+| updated_at | date | not null |
+
+* Watch belongsTo Watchlist
 
 <img width="548" alt="Screen Shot 2021-08-10 at 7 02 18 PM" src="https://user-images.githubusercontent.com/42120659/128945729-5c2a5730-6218-411c-95af-accb450b5aae.png">
