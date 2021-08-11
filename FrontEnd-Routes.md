@@ -27,3 +27,6 @@ This page display details about a specific item that was clicked on by the user.
 - GET /sneax/:id
 - POST /watch/:id
 - DELETE /watch/:id
+- POST /shares/:id
+- PUT /shares/:id
+- DELETE /shares/:id
