@@ -12,7 +12,7 @@
 | created_at |  date  | not null |
 | updated_at |  date  | not null |
 
-* User hasMany SneaX
+* User hasMany Shares
 * User hasMany watchlist
 * User hasMany Tokens
 
@@ -28,7 +28,8 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* SneaX belongsTo User
+* SneaX belongsTo shares
+
 
 # `Shares`
 | column name | data type | details|
