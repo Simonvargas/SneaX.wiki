@@ -1,6 +1,5 @@
 # Welcome to SneaX Wiki
 
-A full-stack application inspired by Robinhood
 
 ## [Feature List](https://github.com/Simonvargas/SneaX/wiki/Feature-List)
 List of minimum viable product features, MVP
