@@ -60,7 +60,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| list_id| integer | not null |
+| watchlist_id| integer | not null |
 | sneax_id | integer | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
